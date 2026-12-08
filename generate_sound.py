@@ -4,7 +4,7 @@ import random
 import wave
 from pathlib import Path
 
-out = Path(__file__).resolve().parent / "dist"
+out = Path(__file__).resolve().parent / "vesper"
 rate = 16000
 
 
